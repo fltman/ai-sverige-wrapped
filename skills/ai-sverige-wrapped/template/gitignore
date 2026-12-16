@@ -1,0 +1,7 @@
+# Personuppgifter: exporten, skrapan och allt som räknats fram ur dem. Committas aldrig.
+data/
+music/
+video/public/music/
+out/
+node_modules/
+.DS_Store

@@ -1,0 +1,32 @@
+{
+ "sample": true,
+ "name": "Exempel Exempelsson",
+ "group": "AI Sverige",
+ "year": 2026,
+ "posts": 148,
+ "busiestPostMonth": {"month": "mars", "posts": 21},
+ "comments": 912,
+ "peopleRepliedTo": 377,
+ "reactionsReceived": 9420,
+ "commentsReceived": 2610,
+ "sharesReceived": 214,
+ "reactionsGiven": 1180,
+ "monthly": [88, 94, 131, 102, 76, 54, 41, 63, 99, 117, 108, 87],
+ "monthNote": "DEC = 1–15 DEC",
+ "peakMonth": {"month": "mars", "actions": 131},
+ "topPosts": [
+  {"hook": "Jag lät en AI planera hela semestern", "date": "2026-03-14", "reactions": 312, "comments": 88, "shares": 19},
+  {"hook": "Tre prompter som sparar mig en timme om dagen", "date": "2026-10-02", "reactions": 287, "comments": 64, "shares": 41},
+  {"hook": "Kan en språkmodell skriva bättre julrim än farmor?", "date": "2026-12-03", "reactions": 251, "comments": 97, "shares": 8}
+ ],
+ "mostShared": {"hook": "Tre prompter som sparar mig en timme om dagen", "shares": 41, "date": "2026-10-02"},
+ "hours": [6, 3, 1, 0, 0, 4, 22, 61, 74, 70, 63, 55, 71, 49, 40, 44, 48, 52, 47, 58, 66, 61, 39, 19],
+ "peakHour": 8,
+ "night": 10,
+ "weekendPct": 27,
+ "activeDays": 211,
+ "streak": 12,
+ "words": 64310,
+ "topics": ["ChatGPT", "Claude", "Gemini", "Midjourney", "Suno", "Copilot"],
+ "persona": {"lines": ["ChatGPT-", "viskaren"], "line": "63 av dina 148 inlägg nämnde ChatGPT."}
+}
